@@ -5143,6 +5143,22 @@
     ]
   },
   {
+    "id": "portabase",
+    "name": "Portabase",
+    "version": "latest",
+    "description": "Portabase is an open-source tool for database backup and restore.",
+    "logo": "portabase.png",
+    "links": {
+      "github": "https://github.com/Portabase/portabase",
+      "website": "https://portabase.io/",
+      "docs": "https://portabase.io/docs/"
+    },
+    "tags": [
+      "backup",
+      "database"
+    ]
+  },
+  {
     "id": "portainer",
     "name": "Portainer",
     "version": "latest",

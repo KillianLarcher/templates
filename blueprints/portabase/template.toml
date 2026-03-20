@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+project_url = "${project_url}"
+project_secret = "${project_secret}"
+
+[config]
+
+[[config.domains]]
+serviceName = "portabase"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+PROJECT_URL = "${project_url}"
+PROJECT_SECRET = "${project_secret}"
+
+[[config.mounts]]
